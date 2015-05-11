@@ -1,6 +1,6 @@
 ![Suckerbot logo](https://cloud.githubusercontent.com/assets/4344677/7550081/dfb86f98-f67d-11e4-88c0-f7addd7b28d4.png)
 
-Using the Telemetry and Code for the Suckerbot DIY Robot
+Programming the Suckerbot DIY Robot
 ========================================================
 
 In these pages you will find some more information about programming Suckerbot (a.k.a. Lollybot).
