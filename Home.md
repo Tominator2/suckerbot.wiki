@@ -5,6 +5,6 @@ Using the Telemetry and Code for the Suckerbot DIY Robot
 
 In these pages you will find some more information about programming Suckerbot (a.k.a. Lollybot).
 
-*  [Receiving Data]() - A brief overview of how data is received from the robot.
+*  [Receiving Data](../Receiving-Data) - A brief overview of how data is received from the robot.
 
-*  [Motor Control]() - An overview of how the robot motors (and wheels) are controlled. 
+*  [Motor Control](../Motor-Control) - An overview of how the robot motors (and wheels) are controlled. 
