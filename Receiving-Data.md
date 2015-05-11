@@ -1,10 +1,10 @@
 # Introduction #
 
-This page provides a brief overview of how data is received from the robot in ControlForm.pas.
+This page provides a brief overview of how data is received from the robot in [ControlForm.pas](https://github.com/Tominator2/suckerbot/blob/master/ControlForm.pas).
 
 # Details #
 
-Data received from the joystick (buttons and joystick values) are decoded in the **HidController1DeviceData** procedure in ControlForm.pas
+Data received from the joystick (buttons and joystick values) are decoded in the **HidController1DeviceData** procedure in [ControlForm.pas](https://github.com/Tominator2/suckerbot/blob/master/ControlForm.pas)
 
 The button states are stored in a global array of Boolean values numbered from 1..19 called **ButtonPressed** where:
 
